@@ -1,0 +1,26 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+# AWS credentials - never commit these!
+server/.env
+client/.env
+*.env
+!.env.example
+*.log
+.DS_Store
+coverage/
+.nyc_output/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+client/node_modules/
+server/node_modules/
+client/build/
+server/dist/
+
+

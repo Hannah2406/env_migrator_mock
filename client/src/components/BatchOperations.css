@@ -1,0 +1,127 @@
+.batch-operations {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.batch-operations h4 {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.info-text {
+  color: #718096;
+  font-size: 0.875rem;
+  margin: 0;
+}
+
+.batch-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.batch-edit,
+.batch-delete {
+  margin-top: 1rem;
+}
+
+.batch-edit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.batch-edit-header h5 {
+  margin: 0;
+  color: #333;
+}
+
+.batch-secrets-list {
+  max-height: 400px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.batch-secret-item {
+  padding: 1rem;
+  background: #f7fafc;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+.batch-secret-item h6 {
+  margin: 0 0 0.75rem 0;
+  color: #4a5568;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.batch-field {
+  margin-bottom: 0.75rem;
+}
+
+.batch-field label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #718096;
+  text-transform: uppercase;
+}
+
+.batch-field textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.batch-edit-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.batch-delete p {
+  margin: 0 0 1rem 0;
+  color: #4a5568;
+}
+
+.batch-delete-options {
+  margin-bottom: 1rem;
+}
+
+.batch-delete-options label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #4a5568;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.batch-delete-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.success-message {
+  background: #c6f6d5;
+  color: #22543d;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  border: 1px solid #9ae6b4;
+  font-size: 0.875rem;
+}
+
+

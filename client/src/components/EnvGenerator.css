@@ -1,0 +1,60 @@
+.env-generator {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-top: 1rem;
+}
+
+.env-generator h4 {
+  margin: 0 0 0.5rem 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.env-actions {
+  margin-top: 1rem;
+}
+
+.env-content-container {
+  margin-top: 1.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.env-content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: #f7fafc;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.env-content-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.env-content {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  font-family: 'Courier New', monospace;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  background: #1a202c;
+  color: #68d391;
+  resize: vertical;
+  min-height: 200px;
+}
+
+.env-content:focus {
+  outline: none;
+}
+
+
